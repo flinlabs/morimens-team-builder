@@ -721,16 +721,16 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0013",
-            "covenantName": "Life Drain"
+            "covenantId": "covenant-0014",
+            "covenantName": "April Tribute"
+          },
+          {
+            "covenantId": "covenant-0020",
+            "covenantName": "Steppenwolf"
           },
           {
             "covenantId": "covenant-0004",
             "covenantName": "Crimson Pulse"
-          },
-          {
-            "covenantId": "covenant-0014",
-            "covenantName": "April Tribute"
           }
         ],
         "preferredStats": [

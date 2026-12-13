@@ -265,12 +265,9 @@ export const ARC_UNIT_SHIFTS: Record<string, ArcUnitShift> = {
     astralReign: -0.06,
     reason: 'Enables near-infinite combos in Faded Legacy. Weaker in Astral Reign because of the per-turn card soft cap.',
   },
-  // Pandia — caught in the Astral Reign Ultra-"24" counter nerf; unusable as a
-  // DPS for most endgame Arc-2 content.
-  'awakener-0039': {
-    astralReign: -0.1,
-    reason: 'Counter DPS was nerfed in Astral Reign. Mainly a niche counter-removal support there.',
-  },
+  // Pandia: no Astral Reign penalty. Her updated guide (2026-12-12) gives her an
+  // Astral Reign playstyle (The Lone Seed + Whip of Madness, double-dipping damage
+  // buffs) as a finisher for STR-heavy Pickman/Tawil teams.
   // Winkle — core of Ultra Retaliate teams in Arc 1.
   'awakener-0053': {
     fadedLegacy: 0.05,

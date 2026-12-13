@@ -1371,3 +1371,10 @@ damage dealer.
 - Not touched: ARC_RULES descriptions and status-glossary (not shown on the site), and the "consult the Silver Key" header tagline.
 - Follow-up: lineup board realm warning now counts all realms including Chaos (was ignoring Chaos, so Chaos+Ultra+Caro showed no warning). Matches isValidRealmComposition. Text: "Too many realms. A team can't have more than 2 different realms."
 - Stopping-point reason now reads "Stopping point: E3. Spend further copies elsewhere."
+
+## 2026-12-12 — Handbook guide overhauls: Caecus, Doresain, Pandia, Pollux
+Tier lists unchanged. Other guide diffs since 12-06 (Helot, Sorel, Alva, Lotan, Tawil, Corposant, GMurphy) only swap "Crit DMG and Crit Rate" word order.
+- **Caecus:** stopping points E0/E2/OE/AA → breakpoints E2, OE, AA (floor E0). Posses Ephemeral Eternity, Feast of Decay. Note rewritten (stall support, Counter DPS with Pickman/Arachne/Tawil, AA = Counter DPS alone). Synergy list already matched.
+- **Doresain:** stopping points were "Any", now E0/E1/E3/OE/AA → breakpoints E1, E3, OE, AA. Posses Cruel Homage, Tiny Wish, Voracious Resolve (Giant's Reign dropped). Saya added to synergies; Vortice kept (earlier engine edge, not in guide). Note no longer says he falls off at endgame.
+- **Pandia:** guide dropped the Keyflare Support build, so Life Drain removed from her covenants; list now April Tribute, Steppenwolf, then Crimson Pulse. Posses Tiny Wish, The Lone Seed, Voracious Resolve (Feast of Decay dropped). Caecus added to synergies, Arachne removed (not in guide). **Astral Reign −0.1 penalty removed** from lib/arc-rules.ts: the new guide gives her an AR playstyle as a finisher for Pickman/Tawil STR teams.
+- **Pollux:** stopping points E3/OE/AA; guide text says E1 is the minimum, so floor stays E1, breakpoints E1, E3, OE, AA. Posse Sacred Bleeding Heart. Castor pairing reason updated. Hameln, Thais, Erica synergies kept (earlier call, not in guide).
