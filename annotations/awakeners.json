@@ -136,13 +136,18 @@
       "awakener-0023",
       "awakener-0045",
       "awakener-0057",
-      "awakener-0056"
+      "awakener-0056",
+      "awakener-0022",
+      "awakener-0062",
+      "awakener-0024",
+      "awakener-0002"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
     "enlightenBreakpoints": [
       "E3",
-      "OE"
+      "OE",
+      "AA"
     ],
     "keySkillSlots": [],
     "keyTalents": [],
@@ -153,7 +158,17 @@
     ],
     "isDivineRealm": false,
     "tier": "C",
-    "notes": "Anti-'bullshit' utility support — dispels Seals and discards enemy-inflicted symptom/status cards, while providing shields and vulnerable. At E3 a Precision-Slash/Combat-Stance burst DPS that wants a team making shields and copying/replaying her cards."
+    "notes": "Utility support or Shield Strike DPS. As a support, she dispels Seal, discards Symptom and State cards, provides Shields and inflicts Vulnerable. As a DPS (E3+), she stacks Shields, then bursts with Strike and Precision Slash. Scales with Death Resistance and has crit stats built into her Exalt, so she is easy to build. Strong in mob fights and reliable Shield output. Countered by Fragile, Weak and Adaptation, and has no permanent damage scaling. Caro: Saya, Thais, Nautila. Ultra: Arachne with The Lone Seed, plus Vivian or Horla. OE gives permanent Crit DMG early in long boss fights, and AA adds Shields.",
+    "keyPairings": [
+      {
+        "partnerId": "awakener-0057",
+        "reason": "Copies Alva's cards and generates multi-play Strike and Defense with her Exalt"
+      },
+      {
+        "partnerId": "awakener-0056",
+        "reason": "Arachne's Exalt and Pursuits let hoarded Combat Stances generate huge Shields in Ultra"
+      }
+    ]
   },
   "awakener-0005": {
     "id": "awakener-0005",

@@ -1378,3 +1378,10 @@ Tier lists unchanged. Other guide diffs since 12-06 (Helot, Sorel, Alva, Lotan, 
 - **Doresain:** stopping points were "Any", now E0/E1/E3/OE/AA → breakpoints E1, E3, OE, AA. Posses Cruel Homage, Tiny Wish, Voracious Resolve (Giant's Reign dropped). Saya added to synergies; Vortice kept (earlier engine edge, not in guide). Note no longer says he falls off at endgame.
 - **Pandia:** guide dropped the Keyflare Support build, so Life Drain removed from her covenants; list now April Tribute, Steppenwolf, then Crimson Pulse. Posses Tiny Wish, The Lone Seed, Voracious Resolve (Feast of Decay dropped). Caecus added to synergies, Arachne removed (not in guide). **Astral Reign −0.1 penalty removed** from lib/arc-rules.ts: the new guide gives her an AR playstyle as a finisher for Pickman/Tawil STR teams.
 - **Pollux:** stopping points E3/OE/AA; guide text says E1 is the minimum, so floor stays E1, breakpoints E1, E3, OE, AA. Posse Sacred Bleeding Heart. Castor pairing reason updated. Hameln, Thais, Erica synergies kept (earlier call, not in guide).
+
+## 2026-12-14 — Alva: community DPS write-up (posted by Felix)
+Additive to her handbook guide; handbook sets still lead each list.
+- Breakpoints E3, OE → E3, OE, AA (guide DPS stopping points; the write-up calls her partially AA-dependent).
+- Synergies += Hameln, Vivian, Horla, Agrippa. Key pairings: Saya (Caro core), Arachne (Ultra core).
+- DPS Arc 2 BiS: wheels add Celestial Beast (Lotan's; +50% Strike Base DMG, multiplies her Death Resistance scaling) and Will Unyielding as ALT_SSR, Hand of Oblivion as GOOD SR. Grace Through Pain ("Lily wheel") was already BiS. Covenants add Twisted Twins: Black (Caro sustain) and Steppenwolf (Ultra burst) after Dream of Medicine / Feast from Afar. Stats: Death Resistance, Crit DMG, ~5% Crit Rate, 15-20 Keyflare.
+- Not added: Mouchette (OE, Doom Recurring) as a niche Caro teammate; meta comps Alva/Saya/Thais/Nautila (Caro) and Alva/Arachne/Vivian/Horla (Ultra) left for Felix to decide.

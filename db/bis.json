@@ -138,9 +138,24 @@
             "wheelName": "Blade of the Titan"
           },
           {
+            "tier": "ALT_SSR",
+            "wheelId": "wheel-0018",
+            "wheelName": "Celestial Beast"
+          },
+          {
+            "tier": "ALT_SSR",
+            "wheelId": "wheel-0025",
+            "wheelName": "Will Unyielding"
+          },
+          {
             "tier": "BIS_SR",
             "wheelId": "wheel-0091",
             "wheelName": "The Land of Nonexistence"
+          },
+          {
+            "tier": "GOOD",
+            "wheelId": "wheel-0092",
+            "wheelName": "Hand of Oblivion"
           }
         ],
         "covenants": [
@@ -153,16 +168,25 @@
             "covenantName": "Feast from Afar"
           },
           {
+            "covenantId": "covenant-0005",
+            "covenantName": "Twisted Twins: Black"
+          },
+          {
+            "covenantId": "covenant-0020",
+            "covenantName": "Steppenwolf"
+          },
+          {
             "covenantId": "covenant-0014",
             "covenantName": "April Tribute"
           }
         ],
         "preferredStats": [
-          "Crit Rate",
+          "DR",
           "Crit DMG",
-          "DR"
+          "Crit Rate",
+          "Keyflare"
         ],
-        "notes": "Memory Spiral useful in team."
+        "notes": "Caro: Twisted Twins: Black triggers Grace Through Pain and her AA for sustain. Ultra: Steppenwolf for burst, or Dream of Medicine for an extra Combat Stance to hold. Celestial Beast's Strike Base DMG stacks with her Death Resistance scaling. With Will Unyielding, add Crit Rate on the covenant. Covenant stats: Death Resistance first, then Crit DMG, about 5% Crit Rate and 15-20 Keyflare. Memory Spiral is useful elsewhere in the team."
       }
     ]
   },
