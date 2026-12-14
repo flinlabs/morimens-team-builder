@@ -1385,3 +1385,12 @@ Additive to her handbook guide; handbook sets still lead each list.
 - Synergies += Hameln, Vivian, Horla, Agrippa. Key pairings: Saya (Caro core), Arachne (Ultra core).
 - DPS Arc 2 BiS: wheels add Celestial Beast (Lotan's; +50% Strike Base DMG, multiplies her Death Resistance scaling) and Will Unyielding as ALT_SSR, Hand of Oblivion as GOOD SR. Grace Through Pain ("Lily wheel") was already BiS. Covenants add Twisted Twins: Black (Caro sustain) and Steppenwolf (Ultra burst) after Dream of Medicine / Feast from Afar. Stats: Death Resistance, Crit DMG, ~5% Crit Rate, 15-20 Keyflare.
 - Not added: Mouchette (OE, Doom Recurring) as a niche Caro teammate; meta comps Alva/Saya/Thais/Nautila (Caro) and Alva/Arachne/Vivian/Horla (Ultra) left for Felix to decide.
+
+## 2026-12-14 — GTulu: community experimental log (posted by Felix)
+Additive; handbook picks stay first.
+- Synergies += Murphy (base), Castor, Erica, Celeste, Caecus, Sanga (all shown in the log's example teams; Pontos and Miryam were already there). The log's "SuperChaos froggy" teammate and the unlabeled portraits weren't identified, so nothing was added for them.
+- Posses += Giant's Reign (Goliath's posse, "versatile alternative" to The Unfallen Throne).
+- BiS wheels: Mind Barrier added as BIS_SR ahead of Elevated Focus (it's the handbook's AR second-slot pick and was missing). Log's second-slot list added: Hymn of the Sovereign, Incalculable Factor, Manikin of Oblivion (ALT_SSR), Shepherd's Staff (GOOD); A Deathless Dream already there. Wheel names in the log were in Russian; matched by translation and Aliemus Regen main stat. "Всенощная присяга" read as A Sleepless Wish (his signature).
+- Covenants += Re-evolution, Ring of Chamber 36 ("all Aliemus Regen covenants apply"). The new Pursuit set was only worth it at E0 per the log, so not added.
+- Notes += exploration tips: relics raise Theophany ATK/DEF (gold/cursed x2), card levels carry over, only STR/Alert/Counter/DMG Amp carry into phase 2, Stars Surge is one Pursuit so temporary DMG Amp does nothing, Prepare triggers on discard.
+- Breakpoints unchanged (E1, E3, OE). The log calls E1 the only must-have; floor stays E0 per handbook (support build is E0).

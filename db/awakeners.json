@@ -52642,7 +52642,13 @@
         "awakener-0017",
         "awakener-0055",
         "awakener-0058",
-        "awakener-0050"
+        "awakener-0050",
+        "awakener-0034",
+        "awakener-0008",
+        "awakener-0015",
+        "awakener-0009",
+        "awakener-0006",
+        "awakener-0045"
       ],
       "conflictsWith": [],
       "viabilityFloor": "E0",
@@ -52664,12 +52670,13 @@
         "posse-0065",
         "posse-0004",
         "posse-0025",
-        "posse-0044"
+        "posse-0044",
+        "posse-0021"
       ],
       "isDivineRealm": true,
       "realmRewrite": "DIVINE_AEQUOR",
       "tier": "A",
-      "notes": "Lemurian support who brings Benthos: Aequor and turns boss fights into a second life for the team. His Exalt grants Temporary Crit Rate and Crit DMG and hits the highest-HP enemy three times off the team's Tentacle DMG. Resonance on his Strike inflicts Vulnerable on all enemies, Resonance on his Defense inflicts Weakness, and Great Old Decree commands every Tentacle to hit all enemies while granting the team Aliemus.\n\nIn boss fights he gains Erosion every turn, and each stack costs the team 10% of its Max HP at end of turn. He gains 3 Etched Memory whenever an Awakener plays a Gnosis Rouse, and Etched Memory can also be built during the exploration by rousing him and using teammates' Exalts. When the team is about to be defeated, or after six turns, he becomes Tulu: Theophany and fights the boss alone. Theophany gains more Max HP the longer the team survived first, and grows stronger with more Etched Memory.\n\nTheophany draws Asterisms and Runes. Playing three Asterisms triggers Stars Surge: red Antares adds damage, blue Scutum inflicts STR down, and yellow Pleiades stacks Tentacle DMG. Matching ranks, runs, or colors add extra hits, and Runes spend Etched Memory to fix the hand. When Theophany falls or six turns pass, Morimens hits every enemy for a large Fixed DMG nuke, the team returns at full HP without his cards, and a free Stars Surge fires at the start of each later turn.\n\nE1 adds Aliemus on Resonance and raises Theophany's Fixed DMG, both scaling with Aliemus Regen. E3 makes Morimens triple damage and inflicts Fainted on the boss, which provides an extra turn. OE grants large Crit buffs plus a permanent Crit bonus for the whole fight. At low difficulty Theophany can clear bosses alone; in Hard Mode and high D-Effect Zone he is used to stack Tentacle DMG for the team. Outside Lemurian teams he still provides an extra HP bar in boss fights.",
+      "notes": "Lemurian support who brings Benthos: Aequor and turns boss fights into a second life for the team. His Exalt grants Temporary Crit Rate and Crit DMG and hits the highest-HP enemy three times off the team's Tentacle DMG. Resonance on his Strike inflicts Vulnerable on all enemies, Resonance on his Defense inflicts Weakness, and Great Old Decree commands every Tentacle to hit all enemies while granting the team Aliemus.\n\nIn boss fights he gains Erosion every turn, and each stack costs the team 10% of its Max HP at end of turn. He gains 3 Etched Memory whenever an Awakener plays a Gnosis Rouse, and Etched Memory can also be built during the exploration by rousing him and using teammates' Exalts. When the team is about to be defeated, or after six turns, he becomes Tulu: Theophany and fights the boss alone. Theophany gains more Max HP the longer the team survived first, and grows stronger with more Etched Memory.\n\nTheophany draws Asterisms and Runes. Playing three Asterisms triggers Stars Surge: red Antares adds damage, blue Scutum inflicts STR down, and yellow Pleiades stacks Tentacle DMG. Matching ranks, runs, or colors add extra hits, and Runes spend Etched Memory to fix the hand. When Theophany falls or six turns pass, Morimens hits every enemy for a large Fixed DMG nuke, the team returns at full HP without his cards, and a free Stars Surge fires at the start of each later turn.\n\nE1 adds Aliemus on Resonance and raises Theophany's Fixed DMG, both scaling with Aliemus Regen. E3 makes Morimens triple damage and inflicts Fainted on the boss, which provides an extra turn. OE grants large Crit buffs plus a permanent Crit bonus for the whole fight. At low difficulty Theophany can clear bosses alone; in Hard Mode and high D-Effect Zone he is used to stack Tentacle DMG for the team. Outside Lemurian teams he still provides an extra HP bar in boss fights.\n\nDuring the exploration, collect Etched Memory, relics and card upgrades before the boss. Each relic raises Theophany's ATK and DEF (gold and cursed relics count double), and Theophany's card levels follow his normal card levels. Only STR, Alert, Counter and DMG Amplification carry into Theophany's fight. Stars Surge counts as one Pursuit, so temporary DMG Amplification doesn't increase it. Prepare also triggers when his cards are discarded, so discard teams make his cards cheaper.",
       "keyPairings": [
         {
           "partnerId": "awakener-0035",

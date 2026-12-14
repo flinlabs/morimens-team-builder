@@ -3698,6 +3698,26 @@
             "wheelName": "A Sleepless Wish"
           },
           {
+            "tier": "ALT_SSR",
+            "wheelId": "wheel-0050",
+            "wheelName": "Hymn of the Sovereign"
+          },
+          {
+            "tier": "ALT_SSR",
+            "wheelId": "wheel-0034",
+            "wheelName": "Incalculable Factor"
+          },
+          {
+            "tier": "ALT_SSR",
+            "wheelId": "wheel-0016",
+            "wheelName": "Manikin of Oblivion"
+          },
+          {
+            "tier": "BIS_SR",
+            "wheelId": "wheel-0086",
+            "wheelName": "Mind Barrier"
+          },
+          {
             "tier": "BIS_SR",
             "wheelId": "wheel-0078",
             "wheelName": "Elevated Focus"
@@ -3716,6 +3736,11 @@
             "tier": "GOOD",
             "wheelId": "wheel-0066",
             "wheelName": "Whisper"
+          },
+          {
+            "tier": "GOOD",
+            "wheelId": "wheel-0106",
+            "wheelName": "Shepherd's Staff"
           }
         ],
         "covenants": [
@@ -3726,12 +3751,20 @@
           {
             "covenantId": "covenant-0001",
             "covenantName": "Deus Ex Machina"
+          },
+          {
+            "covenantId": "covenant-0002",
+            "covenantName": "Re-evolution"
+          },
+          {
+            "covenantId": "covenant-0012",
+            "covenantName": "Ring of Chamber 36"
           }
         ],
         "preferredStats": [
           "Aliemus"
         ],
-        "notes": "Any support wheel works in the second slot; Aliemus Regen is preferred at E1, where it raises his Aliemus gain and Theophany's damage. Gluttony and Whisper are the Faded Legacy picks."
+        "notes": "Any support wheel works in the second slot, but Aliemus Regen is preferred from E1, where it raises his Aliemus gain and Theophany's damage. Hymn of the Sovereign, Incalculable Factor, Manikin of Oblivion, A Deathless Dream, Shepherd's Staff and Elevated Focus all fit. Any Aliemus Regen covenant works, and Aliemus Regen is the only substat he needs. Gluttony and Whisper are the Faded Legacy picks."
       }
     ]
   }
